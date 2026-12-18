@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "title": "Demo · 5G connection",
+  "entries": [
+    {"atMs": 0, "kind": "parameter", "key": "rat", "title": "Radio access", "value": "NR", "context": "Serving cell"},
+    {"atMs": 0, "kind": "parameter", "key": "state", "title": "RRC state", "value": "Idle"},
+    {"atMs": 0, "kind": "parameter", "key": "rsrp", "title": "SS-RSRP", "value": "-101 dBm"},
+    {"atMs": 1300, "kind": "signal", "title": "RRC Setup Request", "context": "NR · RRC · Uplink", "detail": "The device requests an RRC connection."},
+    {"atMs": 2400, "kind": "signal", "title": "RRC Setup", "context": "NR · RRC · Downlink"},
+    {"atMs": 3400, "kind": "signal", "title": "RRC Setup Complete", "context": "NR · RRC · Uplink"},
+    {"atMs": 3400, "kind": "parameter", "key": "state", "title": "RRC state", "value": "Connected"},
+    {"atMs": 3400, "kind": "event", "title": "RRC connected", "context": "Connection", "detail": "Synthetic connection with a 2.1 second setup interval."},
+    {"atMs": 6200, "kind": "signal", "title": "Registration Accept", "context": "5GS · NAS · Downlink"},
+    {"atMs": 6600, "kind": "event", "title": "5G registration complete", "context": "Mobility"},
+    {"atMs": 9600, "kind": "parameter", "key": "rsrp", "title": "SS-RSRP", "value": "-93 dBm"},
+    {"atMs": 10500, "kind": "parameter", "key": "sinr", "title": "SS-SINR", "value": "18 dB"},
+    {"atMs": 12300, "kind": "signal", "title": "Measurement Report", "context": "NR · RRC · Uplink", "detail": "A synthetic measurement update."},
+    {"atMs": 16000, "kind": "parameter", "key": "dl", "title": "Downlink throughput", "value": "24.8 Mbps"},
+    {"atMs": 18000, "kind": "event", "title": "Downlink sample recorded", "context": "Throughput"}
+  ]
+}

@@ -1,0 +1,3 @@
+<resources>
+    <string name="playback_progress">%1$s / %2$s</string>
+</resources>
